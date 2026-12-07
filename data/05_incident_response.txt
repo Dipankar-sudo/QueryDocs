@@ -1,0 +1,15 @@
+BASIC CYBERSECURITY INCIDENT RESPONSE – STARTER STUDY NOTES
+
+A cybersecurity incident is an event that threatens or affects the confidentiality, integrity or availability of information systems or data.
+
+Incident response is an organized process for handling suspected or confirmed security incidents. A basic incident response lifecycle includes preparation; detection and analysis; containment; eradication; recovery; and post-incident review. Organizations may use different names or combine some phases.
+
+Preparation includes defining roles, communication methods, tools, backups and response procedures before an incident occurs.
+
+Detection and analysis involve identifying unusual activity, collecting relevant evidence and determining the scope and likely impact. Logs and alerts can help investigators understand what happened.
+
+Containment aims to limit damage and prevent an incident from spreading. Depending on the situation, this may include isolating an affected device or disabling a compromised account. Actions should follow the organization's approved response plan.
+
+Eradication removes the cause of the incident, such as malicious files or unauthorized access mechanisms. Recovery restores systems and services safely, applies required fixes and monitors for signs that the threat has returned.
+
+A post-incident review records what happened, what worked, what did not work and what should change. Evidence should be handled carefully and incident details should be shared only with authorized people.

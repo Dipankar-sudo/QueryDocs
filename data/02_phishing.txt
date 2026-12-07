@@ -1,0 +1,11 @@
+PHISHING – STARTER STUDY NOTES
+
+Phishing is a social engineering attack in which an attacker pretends to be a trusted person or organization to trick a target into revealing sensitive information, opening a malicious attachment or visiting a harmful website.
+
+Phishing commonly arrives through email, text messages, social media or phone calls. A message may create urgency, claim that an account will be closed, imitate a familiar brand or ask the recipient to verify a password or payment detail.
+
+Warning signs can include an unexpected request for credentials, unusual sender addresses, suspicious links, unexpected attachments, spelling errors, pressure to act quickly and requests to bypass normal procedures. A single warning sign does not prove that a message is malicious; context should be checked.
+
+Users should avoid clicking unexpected links, independently verify requests through a known official channel, inspect the actual sender address and report suspicious messages according to their organization's process. Multi-factor authentication can reduce the impact of a stolen password, although it does not prevent every phishing attack.
+
+Spear phishing is a targeted form of phishing tailored to a particular person or organization. Whaling is a form of targeted phishing aimed at senior executives or other high-profile individuals.

@@ -1,0 +1,13 @@
+NETWORK SECURITY – STARTER STUDY NOTES
+
+Network security refers to policies, practices and technologies used to protect computer networks and the data transmitted through them from unauthorized access, misuse, modification or disruption.
+
+A firewall monitors and controls incoming and outgoing network traffic according to defined security rules. Firewalls can be implemented as software, hardware or cloud-based services. A firewall may allow, block or log traffic based on factors such as IP address, port and protocol.
+
+An intrusion detection system (IDS) monitors network or system activity for signs of suspicious behavior or known threats. It generally raises alerts. An intrusion prevention system (IPS) can take action to block or prevent detected malicious activity.
+
+Encryption converts readable information (plaintext) into an unreadable form (ciphertext) using an algorithm and a key. Decryption converts ciphertext back into readable information. Encryption helps protect confidentiality when data is stored or transmitted.
+
+A virtual private network (VPN) creates an encrypted connection over another network. It can help protect data in transit, especially when using untrusted networks, but it does not make a device completely secure or anonymous.
+
+These notes are introductory educational material and are not a complete network security reference.
