@@ -1,4 +1,4 @@
-# QueryDocs – AI-Powered Document Question Answering System
+# QueryDocs – AI-Powered Document Question Answering System using RAG
 
 QueryDocs is a general-purpose document question-answering application. Upload PDF, TXT, or DOCX files on any subject, build a searchable index, and ask questions answered from the uploaded content.
 
